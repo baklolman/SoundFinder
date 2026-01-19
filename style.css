@@ -1,0 +1,134 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #000;
+  color: #fff;
+  padding-bottom: 120px;
+}
+
+.navbar {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.hero {
+  padding: 20px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.filters button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+.row { padding: 10px; }
+
+.music-row {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.card {
+  min-width: 140px;
+  background: #111;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h4 {
+  font-size: 14px;
+  margin: 6px 0 2px;
+}
+
+.card p {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #111;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  z-index: 9999;
+}
+
+.player img {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+}
+
+.seek {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.seek input {
+  flex: 1;
+}
+
+.expanded {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateY(100%);
+  transition: 0.3s;
+  z-index: 10000;
+}
+
+.expanded.show {
+  transform: translateY(0);
+}
+
+.expanded img {
+  width: 70%;
+  max-width: 300px;
+  border-radius: 20px;
+  margin-top: 40px;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  font-size: 30px;
+}

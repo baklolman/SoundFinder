@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SoundFinder — Indian Music</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">🎧 SoundFinder</div>
+  <input id="searchInput" placeholder="Search songs or artists…" />
+</header>
+
+<section class="hero">
+  <h1>Discover Indian Music</h1>
+  <p>Punjabi · Hindi · Pop · Hip-Hop</p>
+</section>
+
+<section class="filters">
+  <button data-q="Sidhu Moose Wala">Sidhu</button>
+  <button data-q="Arijit Singh">Arijit</button>
+  <button data-q="AP Dhillon">AP Dhillon</button>
+  <button data-q="Diljit Dosanjh">Diljit</button>
+</section>
+
+<main>
+  <section class="row">
+    <h2>🔥 Popular</h2>
+    <div id="popular" class="music-row"></div>
+  </section>
+
+  <section class="row">
+    <h2>🎤 Sidhu Moose Wala</h2>
+    <div id="sidhu" class="music-row"></div>
+  </section>
+
+  <section class="row">
+    <h2>🎶 Arijit Singh</h2>
+    <div id="arijit" class="music-row"></div>
+  </section>
+
+  <section class="row">
+    <h2>🔥 AP Dhillon</h2>
+    <div id="ap" class="music-row"></div>
+  </section>
+</main>
+
+<!-- MINI PLAYER -->
+<footer id="miniPlayer" class="player">
+  <img id="playerImg" />
+  <div class="info">
+    <h4 id="playerTitle">Select a song</h4>
+    <p id="playerArtist"></p>
+    <div class="seek">
+      <span id="cur">0:00</span>
+      <input type="range" id="seek" value="0">
+      <span id="dur">0:00</span>
+    </div>
+  </div>
+  <button id="playBtn">▶</button>
+</footer>
+
+<!-- EXPANDED PLAYER -->
+<div id="expanded" class="expanded">
+  <div class="close" id="close">❌</div>
+  <img id="expImg" />
+  <h2 id="expTitle"></h2>
+  <p id="expArtist"></p>
+  <input type="range" id="expSeek" value="0">
+</div>
+
+<audio id="audio"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
